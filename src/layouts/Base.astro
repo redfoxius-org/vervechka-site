@@ -28,6 +28,9 @@ const current = Astro.url.pathname;
     <meta name="color-scheme" content="light dark" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     {page !== null && (
       <>
         <link rel="canonical" href={abs(href(lang, page))} />
@@ -40,6 +43,10 @@ const current = Astro.url.pathname;
     {page === null && <meta name="robots" content="noindex" />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content={abs('/og-image.png')} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:site_name" content={lang === 'uk' ? 'Вервечка' : 'Vervechka'} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -57,7 +64,7 @@ const current = Astro.url.pathname;
     </div>
     <header class="site-header">
       <div class="wrap header__row">
-        <a class="wordmark" href={href(lang, '')}>{lang === 'uk' ? 'Вервечка' : 'Vervechka'}</a>
+        <a class="wordmark" href={href(lang, '')}><img class="wordmark__logo" src="/logo-symbol.svg" alt="" width="36" height="36" />{lang === 'uk' ? 'Вервечка' : 'Vervechka'}</a>
         {page !== null && (
           <a class="lang-switch" href={href(other, page)} hreflang={other} lang={other} title={t.switchLabel}>{t.switchTo}</a>
         )}
