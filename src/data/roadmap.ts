@@ -171,6 +171,6 @@ export const areas: Area[] = [
 
 // Portal = school web portal, core functionality only (sign-in, school and children, school day, announcements,
 // photo albums, payments, NUS assessment). Not counted: Telegram, push, parent-app tabs, foundation work.
-// 20 of 46 product-plan items are done (phases 1, 2, rows 3.1 and 3.3). Recompute on every status sync.
+// 29 of 47 product-plan items are done (phases 1, 2 incl. 2.11, and 3 incl. 3.9 and 3.10). Recompute on every status sync.
 // The parent app is not shown until its work starts (0% says nothing).
-export const portalPercent = Math.round((100 * 20) / 46);
+export const portalPercent = Math.round((100 * 29) / 47);

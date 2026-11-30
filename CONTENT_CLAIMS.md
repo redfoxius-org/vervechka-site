@@ -10,7 +10,7 @@ Pages: H = home, P = product, SC = screens, S = for schools, PA = for parents, R
 
 1. #2 "No school runs on the platform yet; the pilot is targeted for Q1 2027 (plan)."
 2. #6 / #37 Label semantics: "available now" means implemented in code, not usable by a school. Is the English label "Available now" acceptable, or should it be "Built"?
-3. #40 / #72 / #75 Rows 2.1-2.10 and 3.1, 3.3 shown as "available" (all marked done in the roadmap; 3.1 and 3.3 server side only, the cabinet has no school-day screens); 3.2, 3.4, 3.5 are in specs only and shown as planned: confirm. #43 Quarter dates are the owner's plan.
+3. #40 / #72 / #75 Rows 2.1-2.11 and 3.1-3.10 are marked done in the roadmap (synced 2026-11-30); the site shows no per-feature statuses, only the readiness figure. #43 Quarter dates are the owner's plan.
 4. #23 Pricing model "base + options, free at the start for pilot schools", and "no prices yet".
 5. #44 / #45 Roles of school (controller) and platform (processor), "templates from the platform are being prepared".
 6. #27 / #35 What is encrypted today vs later: diet/allergy/medical notes now (whole note); guardian tax number still "in development".
@@ -116,4 +116,4 @@ Not claimed on purpose: hosting provider or data location, compliance certificat
 
 Owner decision: the site no longer shows per-feature status labels, counters ("done N of M"), legend or engineering phase numbers. The roadmap lists what the MVP will include (basic primary-school functionality plus a basic parent app), the pilot (Q1 2027) and validation (Q2–Q4 2027). The single status is site-wide: in development, no school uses the platform. Status labels in rows above are historical (the register's own bookkeeping), not shown on the site.
 
-Readiness (roadmap page): one figure, school portal core functionality = share of done product-plan items among sign-in, people, school day, announcements, photo albums, payments, NUS assessment (46 items; Telegram, push, parent-app tabs and foundation excluded): 20/46 = 43%. Parent app is not shown until its development starts. Recompute from `docs/roadmap.md` on every sync (`portalPercent` in `src/data/roadmap.ts`).
+Readiness (roadmap page): one figure, school portal core functionality = share of done product-plan items among sign-in, people, school day, announcements, photo albums, payments, NUS assessment (47 items: the 46 counted on 2026-11-28 plus the new row 2.11; Telegram, push, parent-app tabs and foundation excluded): 29/47 = 62% (done: all of phases 1, 2 and 3 as marked in `docs/roadmap.md`, synced 2026-11-30). Parent app is not shown until its development starts. Recompute from `docs/roadmap.md` on every sync (`portalPercent` in `src/data/roadmap.ts`).
